@@ -1,0 +1,466 @@
+/* === American Space Isfara — Styles === */
+/* Base Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0a1a3a;
+    color: #ffffff;
+    line-height: 1.6;
+  }
+  
+  /* === Layout === */
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  /* === Header === */
+  .site-header {
+    background-color: #102b6a;
+    border-bottom: 2px solid #e63946;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  .header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .brand {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+  }
+  
+  .brand-logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 15px;
+    border: 2px solid white;
+  }
+  
+  .brand-text h1 {
+    font-size: 1.3rem;
+    margin-bottom: 0.2rem;
+  }
+  
+  .brand-text .subtitle {
+    font-size: 0.85rem;
+    color: #b0c4ff;
+  }
+  
+  .main-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 1.2rem;
+    transition: color 0.3s ease;
+    font-weight: 500;
+  }
+  
+  .main-nav a:hover {
+    color: #e63946;
+  }
+  
+  /* === Hero === */
+  .hero {
+    background: linear-gradient(rgba(10, 26, 58, 0.9), rgba(10, 26, 58, 0.9)),
+                url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1600&auto=format&fit=crop")
+                center/cover no-repeat;
+    padding: 5rem 1rem;
+    text-align: center;
+    border-radius: 10px;
+    margin: 2rem 0;
+  }
+  
+  .hero h2 {
+    font-size: 2.3rem;
+    margin-bottom: 1rem;
+    color: #ffffff;
+  }
+  
+  .hero p {
+    color: #d1d8ff;
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 2rem;
+    font-size: 1.05rem;
+  }
+  
+  .hero-actions .button {
+    margin: 0.5rem;
+  }
+  
+  /* === Buttons === */
+  .button {
+    display: inline-block;
+    background: transparent;
+    color: #ffffff;
+    border: 1.5px solid #ffffff;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  
+  .button:hover {
+    background: #e63946;
+    border-color: #e63946;
+  }
+  
+  .button.primary {
+    background: #e63946;
+    border-color: #e63946;
+  }
+  
+  .button.primary:hover {
+    background: #ff4f5a;
+  }
+  
+  /* === Sections === */
+  .section {
+    padding: 3rem 0;
+    border-bottom: 1px solid #22345c;
+  }
+  
+  .section-head {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .section-head h3 {
+    font-size: 1.8rem;
+    color: #ffffff;
+  }
+  
+  .section-head .muted {
+    color: #b3bfff;
+    font-size: 0.95rem;
+  }
+  
+  /* === Controls === */
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 2rem;
+  }
+  
+  .controls input,
+  .controls select {
+    padding: 0.6rem;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-size: 0.95rem;
+    background: #182d58;
+    color: #ffffff;
+  }
+  
+  /* === Cards === */
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .card {
+    background: #142b5c;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.4);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.5);
+  }
+  
+  .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+  
+  .card-body {
+    padding: 1rem;
+  }
+  
+  .card-body h4 {
+    margin-bottom: 0.5rem;
+    color: #ffffff;
+  }
+  
+  .card-body .muted {
+    color: #b3bfff;
+    font-size: 0.85rem;
+    margin-bottom: 0.6rem;
+  }
+  
+  .card-footer {
+    margin-top: auto;
+    padding: 1rem;
+    text-align: right;
+  }
+  
+  /* === Gallery === */
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+  }
+  
+  .gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+  
+  .gallery-item img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  
+  .gallery-item:hover img {
+    transform: scale(1.08);
+  }
+  
+  .g-meta {
+    position: absolute;
+    bottom: 0;
+    background: rgba(0, 0, 50, 0.6);
+    color: #fff;
+    width: 100%;padding: 0.4rem 0.6rem;
+    font-size: 0.8rem;
+  }
+  
+  /* === Schedule === */
+  .schedule-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .schedule-item {
+    background: #142b5c;
+    padding: 1rem;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  /* === Map === */
+  .map-and-address {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  
+  .map-frame iframe {
+    width: 400px;
+    height: 300px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  }
+  
+  .address-card {
+    background: #142b5c;
+    padding: 1.5rem;
+    border-radius: 8px;
+    max-width: 360px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+  }
+  
+  .address-card h4 {
+    margin-bottom: 0.5rem;
+    color: #ffffff;
+  }
+  
+  .address-card p {
+    margin-bottom: 0.4rem;
+    color: #c5ceff;
+  }
+  
+  /* === Volunteer Form === */
+  .volunteer-form {
+    background: #142b5c;
+    padding: 2rem;
+    border-radius: 8px;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+  }
+  
+  .form-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+  }
+  
+  .form-row label {
+    margin-bottom: 0.4rem;
+    font-weight: 500;
+    color: #b3c4ff;
+  }
+  
+  .form-row input {
+    padding: 0.7rem;
+    border: none;
+    border-radius: 5px;
+    background: #182d58;
+    color: white;
+    font-size: 0.95rem;
+  }
+  
+  .form-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  
+  /* === Footer === */
+  .site-footer {
+    background: #0a1a3a;
+    text-align: center;
+    padding: 1rem;
+    color: #99aaff;
+    border-top: 2px solid #e63946;
+  }
+  
+  /* === Modal === */
+  .modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,30,0.8);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+  }
+  
+  .modal.show {
+    display: flex;
+  }
+  
+  .modal-content {
+    background: #142b5c;
+    padding: 1rem;
+    border-radius: 8px;
+    max-width: 600px;
+    width: 90%;
+    position: relative;
+    animation: fadeIn 0.3s ease;
+    color: white;
+  }
+  
+  .modal-content img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+  }
+  
+  .modal-close {
+    position: absolute;
+    right: 10px;
+    top: 5px;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+  }
+  
+  .modal-close:hover {
+    color: #e63946;
+  }
+  
+  .modal-text h3 {
+    margin-bottom: 0.3rem;
+  }
+  
+  .modal-text p {
+    margin-bottom: 0.5rem;
+    color: #cfd8ff;
+  }
+  
+  /* === Toast === */
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #e63946;
+    color: white;
+    padding: 0.7rem 1.2rem;
+    border-radius: 5px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    font-weight: 500;
+  }
+  
+  .toast.show {
+    opacity: 1;
+  }
+  
+  /* === Animations === */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* === Responsive === */
+  @media (max-width: 768px) {
+    .header-inner {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .main-nav {
+      margin-top: 1rem;
+    }
+  
+    .map-frame iframe {
+      width: 100%;
+      height: 260px;
+    }
+  
+    .address-card {
+      width: 100%;
+    }
+  
+    .hero h2 {
+      font-size: 1.8rem;
+    }
+  }

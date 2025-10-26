@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>American Space Isfara — Volunteer Lessons</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ392jJx7zh9nE4rd109DjNJKibsixnJbKbQ&s" alt="American Space logo" class="brand-logo">
+        <div class="brand-text">
+          <h1>American Space Isfara</h1>
+          <p class="subtitle">Volunteer Lessons & Community Programs</p>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <a href="#lessons">Lessons</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#map">Location</a>
+        <a href="#volunteer">Volunteers</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <h2>Explore, Learn and Inspire</h2>
+        <p>All lessons, programs, and volunteer activities happening at American Space Isfara — stay updated and join our community.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#lessons">View Lessons</a>
+          <a class="button" href="#volunteer">Become a Volunteer</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="lessons" class="section">
+      <div class="section-head">
+        <h3>Lessons & Programs</h3>
+        <p class="muted">Descriptions, photos, schedules, and volunteer needs</p>
+      </div>
+
+      <div class="controls">
+        <input id="searchInput" type="search" placeholder="Search..." />
+        <select id="filterType">
+          <option value="">All types</option>
+          <option value="Lesson">Lesson</option>
+          <option value="Workshop">Workshop</option>
+          <option value="Game">Game</option>
+          <option value="Program">Program</option>
+        </select>
+        <button id="showUpcoming" class="button">Upcoming only</button>
+      </div>
+
+      <div id="lessonsGrid" class="cards-grid"></div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="section-head">
+        <h3>Photo Gallery</h3>
+        <p class="muted">Snapshots from our recent lessons and events</p>
+      </div>
+      <div id="galleryGrid" class="gallery-grid"></div>
+    </section>
+
+    <section id="schedule" class="section">
+      <div class="section-head">
+        <h3>Schedule</h3>
+        <p class="muted">Upcoming lessons and programs</p>
+      </div>
+      <div id="scheduleList" class="schedule-list"></div>
+    </section>
+
+    <section id="map" class="section">
+      <div class="section-head">
+        <h3>Our Location</h3>
+        <p class="muted">American Space Isfara, Sughd Region, Tajikistan</p>
+      </div>
+      <div class="map-and-address">
+        <div class="map-frame">
+          <iframe
+            src="https://www.google.com/maps?q=American+Space+Isfara&output=embed"
+            allowfullscreen=""
+            loading="lazy"
+          ></iframe>
+        </div>
+        <div class="address-card">
+          <h4>American Space Isfara</h4>
+          <p>Isfara, Sughd, Tajikistan</p>
+          <p><strong>Phone:</strong> +992 98-760-13-22</p>
+          <p><strong>Email:</strong> acisfara@gmail.com</p>
+          <a class="button primary" target="_blank"
+             href="https://www.google.com/maps/search/?api=1&query=American+Space+Isfara">
+             Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="volunteer" class="section">
+      <div class="section-head">
+        <h3>Become a Volunteer</h3>
+        <p class="muted">Join our mission — teach, create, and inspire the community!</p>
+      </div>
+
+      <form id="volunteerForm" class="volunteer-form" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" required /></div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+  
+          <div class="form-row">
+            <label for="interests">How can you help? (e.g. teaching, photo/video)</label>
+            <input id="interests" name="interests" />
+          </div>
+  
+          <div class="form-row">
+            <label for="availability">Availability (days / hours)</label>
+            <input id="availability" name="availability" />
+          </div>
+  
+          <div class="form-actions">
+            <button type="submit" class="button primary">Submit</button>
+            <button type="reset" class="button">Clear</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  
+    <footer class="site-footer">
+      <p>© <span id="year"></span> American Space Isfara — All rights reserved.</p>
+    </footer>
+  
+    <!-- Modal -->
+    <div id="modal" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" id="modalClose">&times;</button>
+        <img id="modalImage" alt="">
+        <div class="modal-text">
+          <h3 id="modalTitle"></h3>
+          <p id="modalType"></p>
+          <p id="modalTime"></p>
+          <p id="modalDesc"></p>
+        </div>
+      </div>
+    </div>
+  
+    <div id="toast" class="toast"></div>
+  
+    <script src="app.js" defer></script>
+  </body>
+</html>
